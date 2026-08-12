@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Tela Inicial CRUD</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/TelaInicialCrud.styles.css" asp-append-version="true" />
+
+    <style>
+        body {
+            background-color: #f7f8fa;
+            color: #343a40;
+        }
+
+        /* Barra de navegação */
+        .navbar-custom {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            color: #343a40 !important;
+            letter-spacing: 0.2px;
+        }
+
+        .navbar-nav .nav-link {
+            color: #555 !important;
+            padding: 0.6rem 0.9rem;
+            margin: 0 2px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+            .navbar-nav .nav-link:hover {
+                background-color: #f1f3f5;
+                color: #212529 !important;
+            }
+
+            .navbar-nav .nav-link.active {
+                background-color: #f1f3f5;
+                color: #212529 !important;
+            }
+
+        /* Conteúdo */
+        main {
+            min-height: calc(100vh - 150px);
+            padding-top: 10px;
+        }
+
+        /* Rodapé */
+        .footer {
+            background-color: #ffffff;
+            padding: 18px 0;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+            .footer a {
+                color: #555;
+                text-decoration: none;
+            }
+
+                .footer a:hover {
+                    text-decoration: underline;
+                }
+
+        /* Botão do menu mobile */
+        .navbar-toggler {
+            border-color: #dee2e6;
+        }
+
+            .navbar-toggler:focus {
+                box-shadow: 0 0 0 0.15rem rgba(0, 0, 0, 0.08);
+            }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-light navbar-custom mb-4">
+            <div class="container">
+
+                <a class="navbar-brand"
+                   asp-area=""
+                   asp-controller="Home"
+                   asp-action="Index">
+                    Tela Inicial CRUD
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target=".navbar-collapse"
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false"
+                        aria-label="Abrir menu de navegação">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+
+                    <ul class="navbar-nav flex-grow-1">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-area=""
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Início
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-area=""
+                               asp-controller="Vendas"
+                               asp-action="Index">
+                                Vendas
+                            </a>
+                        </li>
+
+                        <partial name="_LoginPartial" />
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <footer class="footer border-top">
+        <div class="container">
+            &copy; 2026 - Tela Inicial CRUD -
+            <a asp-area=""
+               asp-controller="Home"
+               asp-action="Privacy">
+                Privacidade
+            </a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

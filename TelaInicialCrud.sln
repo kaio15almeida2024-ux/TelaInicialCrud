@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelaInicialCrud", "TelaInicialCrud\TelaInicialCrud.csproj", "{B1321D19-AF6B-49E1-B7D1-33F313BA06B6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1321D19-AF6B-49E1-B7D1-33F313BA06B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1321D19-AF6B-49E1-B7D1-33F313BA06B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1321D19-AF6B-49E1-B7D1-33F313BA06B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1321D19-AF6B-49E1-B7D1-33F313BA06B6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A41A13C0-4CD1-4174-A40B-5A4941B48303}
+	EndGlobalSection
+EndGlobal

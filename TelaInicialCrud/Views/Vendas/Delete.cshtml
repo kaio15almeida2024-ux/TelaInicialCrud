@@ -1,0 +1,110 @@
+﻿```cshtml
+@model TelaInicialCrud.Models.Venda
+
+@{
+    ViewData["Title"] = "Excluir Venda";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-7">
+
+            <div class="card shadow-sm border-0 rounded-4">
+
+                <div class="card-header bg-danger text-white rounded-top-4 py-4">
+                    <h1 class="h3 mb-1">Excluir Venda</h1>
+                    <p class="mb-0 opacity-75">
+                        Confirme se deseja excluir este projeto.
+                    </p>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <div class="alert alert-warning border-0 rounded-3">
+                        <strong>Atenção!</strong>
+                        Esta ação não poderá ser desfeita.
+                    </div>
+
+                    <div class="row mb-3 pb-3 border-bottom">
+                        <div class="col-sm-4 fw-semibold text-secondary">
+                            Nome do Projeto
+                        </div>
+                        <div class="col-sm-8">
+                            @Html.DisplayFor(model => model.NomeProjeto)
+                        </div>
+                    </div>
+
+                    <div class="row mb-3 pb-3 border-bottom">
+                        <div class="col-sm-4 fw-semibold text-secondary">
+                            Descrição
+                        </div>
+                        <div class="col-sm-8">
+                            @Html.DisplayFor(model => model.Descricao)
+                        </div>
+                    </div>
+
+                    <div class="row mb-3 pb-3 border-bottom">
+                        <div class="col-sm-4 fw-semibold text-secondary">
+                            Valor
+                        </div>
+                        <div class="col-sm-8">
+                            @Html.DisplayFor(model => model.Valor)
+                        </div>
+                    </div>
+
+                    <div class="row mb-3 pb-3 border-bottom">
+                        <div class="col-sm-4 fw-semibold text-secondary">
+                            Data de Início
+                        </div>
+                        <div class="col-sm-8">
+                            @Html.DisplayFor(model => model.DataInicio)
+                        </div>
+                    </div>
+
+                    <div class="row mb-3 pb-3 border-bottom">
+                        <div class="col-sm-4 fw-semibold text-secondary">
+                            Data de Término
+                        </div>
+                        <div class="col-sm-8">
+                            @Html.DisplayFor(model => model.DataFinal)
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold text-secondary">
+                            Quantidade de Pessoas
+                        </div>
+                        <div class="col-sm-8">
+                            @Html.DisplayFor(model => model.QuantPessoas)
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="card-footer bg-light border-0 rounded-bottom-4 p-4">
+                    <form asp-action="Delete">
+                        <input type="hidden" asp-for="IdProjeto" />
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <a asp-action="Index"
+                               class="btn btn-outline-secondary">
+                                Voltar para a Lista
+                            </a>
+
+                            <button type="submit"
+                                    class="btn btn-danger">
+                                Excluir Venda
+                            </button>
+
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+```
